@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name - Portfolio</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; color: #333; }
+        header { background-color: #007bff; color: white; padding: 20px; text-align: center; }
+        nav { margin-top: 10px; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; }
+        section { padding: 20px; margin: 20px auto; max-width: 800px; background: white; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        h2 { color: #007bff; }
+        ul { list-style-type: none; padding: 0; }
+        li { margin-bottom: 10px; }
+        footer { text-align: center; padding: 10px; background-color: #007bff; color: white; }
+        img { max-width: 150px; border-radius: 50%; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Badrinath</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <img src="https://cdn.vectorstock.com/i/1000v/15/97/avatar-profile-icon-in-flat-style-male-user-vector-51581597.jpg" alt="your photo" style="float: left; margin-right: 20px;">
+        <p> "I'm a passionate [major] student at [anna university] with interests in [designing]. I enjoy [playing volleyball] and am eager to contribute to [software industry]."</p>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <ul>
+            <li><strong>Degree:</strong> [Information Technology]<br>
+                <strong>Institution:</strong> [Anna University ]<br>
+                <strong>Graduation:</strong> [2023-2027]<br>
+                <strong>GPA:</strong> [8.5]</li>
+            <!-- Add more if needed -->
+        </ul>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li><strong>Technical:</strong> HTML, CSS, JavaScript, Python, Git</li>
+            <li><strong>Soft Skills:</strong> Teamwork, Problem-Solving, Communication</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <ul>
+            <li><strong>Project Name:</strong> [ Personal Blog Website]<br>
+                <strong>Description:</strong> Built a responsive site using HTML/CSS. [Add details, tech used, outcomes.]<br>
+                <strong>Link:</strong> <a href="https://github.com/yourusername/project-repo">GitHub Repo</a></li>
+            <!-- Add more projects -->
+        </ul>
+    </section>
+
+    <section id="experience">
+        <h2>Experience</h2>
+        <ul>
+            <li><strong>Role:</strong> [ Intern at XYZ Company]<br>
+                <strong>Duration:</strong> [Dates]<br>
+                <strong>Description:</strong> [Key responsibilities and achievements.]</li>
+            <!-- Add if applicable -->
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="spbadrinath1@gmail.com">your.email@example.com</a></p>
+        <p>LinkedIn: <a href="https://linkedin.com/in/yourprofile">linkedin.com/in/yourprofile</a></p>
+        <p>GitHub: <a href="https://github.com/yourusername">github.com/yourusername</a></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Your Name. All rights reserved.</p>
+    </footer>
+</body>
+</html>
+
+OUTPUT:
+ 
+
